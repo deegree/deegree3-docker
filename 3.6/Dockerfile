@@ -1,7 +1,8 @@
 # This file is available under the following license:
 # under LGPL 2.1 (LICENSE.TXT) Copyright 2025 Torsten Friebe <tfr@users.sourceforge.net>
-FROM tomcat:10-jdk17
 
+ARG TOMCAT_VERSION=10.1
+FROM tomcat:${TOMCAT_VERSION}-jdk17-temurin-jammy
 ARG BUILD_DATE
 ARG VCS_REF
 ARG VCS_URL
@@ -11,7 +12,7 @@ LABEL maintainer="deegree TMC <tmc@deegree.org>" \
   org.opencontainers.image.revision=$VCS_REF
 
 # set deegree version
-ARG DEEGREE_VERSION=3.6.14
+ARG DEEGREE_VERSION=3.6.15
 
 # API key to use; if empty will not change API key
 ENV DEEGREE_API_KEY=
