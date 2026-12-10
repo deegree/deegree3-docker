@@ -2,7 +2,7 @@
 
 # Supported images and tags
 
-- deegree 3.6 (JDK 17/Tomcat 10.1): `3.6.16`, `3.6`, `latest` (deprecated tags: `3.6.15`, `3.6.14`, `3.6.13`, `3.6.12`, `3.6.11`, `3.6.10`,`3.6.9`, `3.6.8`, `3.6.7`, `3.6.6`, `3.6.5`, `3.6.4`, `3.6.3`, `3.6.2`, `3.6.1`, `3.6.0`) - [Dockerfile](https://github.com/deegree/deegree3-docker/blob/main/3.6/Dockerfile)
+- deegree 3.6 (JDK 17/Tomcat 10.1): `3.6.17`, `3.6`, `latest` (deprecated tags: `3.6.16`, `3.6.15`, `3.6.14`, `3.6.13`, `3.6.12`, `3.6.11`, `3.6.10`,`3.6.9`, `3.6.8`, `3.6.7`, `3.6.6`, `3.6.5`, `3.6.4`, `3.6.3`, `3.6.2`, `3.6.1`, `3.6.0`) - [Dockerfile](https://github.com/deegree/deegree3-docker/blob/main/3.6/Dockerfile)
 
 # Updated but unmaintained images and tags
 

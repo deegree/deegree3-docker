@@ -12,7 +12,7 @@ LABEL maintainer="deegree TMC <tmc@deegree.org>" \
   org.opencontainers.image.revision=$VCS_REF
 
 # set deegree version
-ARG DEEGREE_VERSION=3.6.16
+ARG DEEGREE_VERSION=3.6.17
 
 # API key to use; if empty will not change API key
 ENV DEEGREE_API_KEY=
